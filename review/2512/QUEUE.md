@@ -48,3 +48,7 @@ id | files | time
 267 | 267-set.jpg, 267-2.jpg, 267-3.jpg, 267-4.jpg, 267-A.jpg, 267-B.jpg | 25/12/2026 07:27 | all tables redone as single untouched crops of the real PDF pages; new cover pair
 281 | 281-set.jpg, 281-A.jpg, 281-B.jpg | 25/12/2026 14:59 | cover line shortened; new cover pair; pictures 2 to 5 are the same files
 253 | 253-set.jpg, 253-4.jpg | 25/12/2026 14:59 | picture 4 now says other costs of £430.00 are not shown; the rest are the same files
+262 | 262-6.jpg | 25/12/2026 15:11 | new picture: the workbook's own chart "Mock scores (%), latest 12", resized in a temporary copy, not redrawn; chart text 35 px
+258 | 258-6.jpg | 25/12/2026 15:11 | new picture: the workbook's own chart "Income and expenses by month", resized in a temporary copy, not redrawn; chart text 30 px
+266 | 266-cover2-A.jpg, 266-cover2-B.jpg | 25/12/2026 15:11 | cover pair: two versions of the same cover, different line and card
+258 | 258-cover2-A.jpg, 258-cover2-B.jpg | 25/12/2026 15:11 | cover pair: two versions of the same cover, different title and line
