@@ -83,3 +83,6 @@ id | files | time
 253 | 253-4-v2.jpg | 25/12/2026 22:04 | new heading from Notion Build: See what's left each term, with the new crop
 233 | ../../social/2027-01/233-explainer-v1.mp4 | 25/12/2026 22:57 | new video, buyers' files only; sha256 37384f90692495635cad050d04fb5da9a81edaa8bd57fda412ca681d540d3f32; Etsy cut 233-etsy-14s-v1.mp4
 218 | ../../social/2027-01/218-explainer-v1.mp4 | 25/12/2026 22:57 | new video, buyers' files only; sha256 2a73ff67ce4e60d988d223cabf2b635ae329c138f684ea927426966bbc049ea6; Etsy cut 218-etsy-14s-v1.mp4
+217 | ../../social/2027-01/217-explainer-v1.mp4 | 25/12/2026 23:02 | new video, buyers' files only; sha256 bc80d1b06bbd05093470a402ef4cd6e10d9103c63028c9be7d169a355d24e2bb; Etsy cut 217-etsy-14s-v1.mp4
+110 | ../../social/2027-01/110-explainer-v1.mp4 | 25/12/2026 23:02 | new video, buyers' files only; sha256 36d4530271d3ee88dd114915d3a48a8a96efafcfe0078331d44ba3aa0bccdc57; Etsy cut 110-etsy-14s-v1.mp4
+006 | ../../social/2027-01/006-explainer-v1.mp4 | 25/12/2026 23:02 | new video, buyers' files only; sha256 69c2b1d24093b222e7fe81a69f592c0a19d1914fb3fb805d9a21cf1888056c70; Etsy cut 006-etsy-14s-v1.mp4
