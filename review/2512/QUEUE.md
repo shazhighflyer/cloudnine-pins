@@ -45,3 +45,4 @@ id | files | time
 251 | 251-set.jpg, 251-2.jpg, 251-3.jpg, 251-4.jpg | 25/12/2026 07:02 | picture 4 redone: black lines gone; pictures 1, 2, 3 and 5 are the same files
 233 | 233-set.jpg, 233-2.jpg, 233-3.jpg, 233-4.jpg, 233-A.jpg, 233-B.jpg | 25/12/2026 07:02 | pictures 1 and 2 redone: black cell lines gone; new cover pair
 153 | 153-set.jpg, 153-2.jpg, 153-3.jpg, 153-4.jpg | 25/12/2026 07:02 | picture 2 redone: black cell line gone; the rest are the same files
+267 | 267-set.jpg, 267-2.jpg, 267-3.jpg, 267-4.jpg, 267-A.jpg, 267-B.jpg | 25/12/2026 07:27 | all tables redone as single untouched crops of the real PDF pages; new cover pair
