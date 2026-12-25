@@ -46,3 +46,5 @@ id | files | time
 233 | 233-set.jpg, 233-2.jpg, 233-3.jpg, 233-4.jpg, 233-A.jpg, 233-B.jpg | 25/12/2026 07:02 | pictures 1 and 2 redone: black cell lines gone; new cover pair
 153 | 153-set.jpg, 153-2.jpg, 153-3.jpg, 153-4.jpg | 25/12/2026 07:02 | picture 2 redone: black cell line gone; the rest are the same files
 267 | 267-set.jpg, 267-2.jpg, 267-3.jpg, 267-4.jpg, 267-A.jpg, 267-B.jpg | 25/12/2026 07:27 | all tables redone as single untouched crops of the real PDF pages; new cover pair
+281 | 281-set.jpg, 281-A.jpg, 281-B.jpg | 25/12/2026 14:59 | cover line shortened; new cover pair; pictures 2 to 5 are the same files
+253 | 253-set.jpg, 253-4.jpg | 25/12/2026 14:59 | picture 4 now says other costs of £430.00 are not shown; the rest are the same files
