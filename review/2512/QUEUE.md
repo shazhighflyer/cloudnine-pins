@@ -64,3 +64,7 @@ id | files | time
 252 | 252-cover2-A.jpg, 252-cover2-B.jpg | 25/12/2026 18:11 | cover pair again, letters mixed again: one of the two was corrected at 17:11, after the first pair was queued
 252 | 252-C.jpg | 25/12/2026 18:18 | a third cover, to judge against the 252-cover2 pair
 252 | 252-3c.jpg | 25/12/2026 18:18 | newest picture 3, one card whole. Judge this one, not 252-3b.jpg (252-setb.jpg still shows the older picture 3)
+011 | 011-1-v2.jpg | 25/12/2026 21:06 | cover: the laptop now shows the Overview tab (Money in, Money out, Safe per week), not Phone summary. Title and £88 card unchanged
+011 | 011-5-v2.jpg | 25/12/2026 21:06 | what you get: the five tabs buyers have; Phone summary taken out
+072 | 072-5-v2.jpg | 25/12/2026 21:06 | what you get: Dashboard taken out, Fee Inputs put in
+212 | 212-5-v2.jpg | 25/12/2026 21:06 | what you get: Dashboard taken out
