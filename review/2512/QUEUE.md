@@ -31,3 +31,7 @@ id | files | time
 110 | 110-A.jpg, 110-B.jpg | 25/12/2026 04:50 | cover test only, no set; the current cover is the corrected copy that says "for Goodnotes"
 110 | 110-A.jpg | 25/12/2026 05:06 | A redone after your note: page zoomed in, side tabs gone, every word at least 25 px inside the 4:5 tile; B unchanged
 251 | 251-set.jpg, 251-2.jpg, 251-3.jpg, 251-4.jpg, 251-A.jpg, 251-B.jpg | 25/12/2026 06:38 | new set and cover test
+280 | 280-set.jpg, 280-2.jpg, 280-3.jpg, 280-4.jpg, 280-A.jpg, 280-B.jpg | 25/12/2026 06:41 | new set and cover test
+282 | 282-set.jpg, 282-2.jpg, 282-3.jpg, 282-4.jpg, 282-A.jpg, 282-B.jpg | 25/12/2026 06:41 | new set and cover test
+281 | 281-set.jpg, 281-2.jpg, 281-3.jpg, 281-4.jpg, 281-A.jpg, 281-B.jpg | 25/12/2026 06:41 | new set and cover test
+253 | 253-set.jpg, 253-2.jpg, 253-3.jpg, 253-4.jpg, 253-A.jpg, 253-B.jpg | 25/12/2026 06:41 | new set and cover test; picture 4 leaves out the row "Other costs £430.00", so £2,460.00 less £1,280.00 does not give £750.00 on the picture
