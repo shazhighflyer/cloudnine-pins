@@ -70,3 +70,7 @@ id | files | time
 212 | 212-5-v2.jpg | 25/12/2026 21:06 | what you get: Dashboard taken out
 234 | 234-2-v2.jpg | 25/12/2026 21:10 | income log: the dates on the older picture are not the ones in buyers' Google and November files, so it now shows Source, Amount received and Reference
 234 | 234-3-v2.jpg | 25/12/2026 21:10 | expenses: same reason, it now shows HMRC category, Amount and Reference
+110 | 110-2.jpg | 25/12/2026 21:15 | Ramadan planner, a daily page (Day 01, second half); waits for Sheraz's yes
+110 | 110-3.jpg | 25/12/2026 21:15 | Ramadan planner, the Qur'an khatam tracker page; waits for Sheraz's yes
+110 | 110-4.jpg | 25/12/2026 21:15 | Ramadan planner, the Laylat al-Qadr page for the last ten nights; waits for Sheraz's yes
+110 | 110-5.jpg | 25/12/2026 21:15 | Ramadan planner, what you get; waits for Sheraz's yes
