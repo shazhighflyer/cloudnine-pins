@@ -60,3 +60,5 @@ id | files | time
 011 | 011-7b.jpg | 25/12/2026 17:22 | picture 7 redone: the four steps are now the four cards, "Google Sheets or desktop Excel" under the headline, no font line
 072 | 072-7b.jpg | 25/12/2026 17:22 | picture 7 redone: the four steps are now the four cards, "Google Sheets or desktop Excel" under the headline, no font line
 004 | 004-7b.jpg | 25/12/2026 17:22 | picture 7 redone: the four steps are now the four cards, "Google Sheets or desktop Excel" under the headline, no font line
+252 | 252-setb.jpg, 252-2b.jpg, 252-3b.jpg | 25/12/2026 18:11 | picture 3 redone after the FAIL: Needed column only, both cards whole; picture 2 shows the rows in the new order; pictures 4 to 6 are the same
+252 | 252-cover2-A.jpg, 252-cover2-B.jpg | 25/12/2026 18:11 | cover pair again, letters mixed again: one of the two was corrected at 17:11, after the first pair was queued
