@@ -68,3 +68,5 @@ id | files | time
 011 | 011-5-v2.jpg | 25/12/2026 21:06 | what you get: the five tabs buyers have; Phone summary taken out
 072 | 072-5-v2.jpg | 25/12/2026 21:06 | what you get: Dashboard taken out, Fee Inputs put in
 212 | 212-5-v2.jpg | 25/12/2026 21:06 | what you get: Dashboard taken out
+234 | 234-2-v2.jpg | 25/12/2026 21:10 | income log: the dates on the older picture are not the ones in buyers' Google and November files, so it now shows Source, Amount received and Reference
+234 | 234-3-v2.jpg | 25/12/2026 21:10 | expenses: same reason, it now shows HMRC category, Amount and Reference
