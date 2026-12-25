@@ -56,3 +56,4 @@ id | files | time
 011 | 011-6.jpg, 011-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Transactions tab, five of eight payments, £72.50 ringed; four steps to start, from the setup guide
 072 | 072-6.jpg, 072-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Target Price tab, lowest price £5.10 ringed; four steps to start, from the setup guide
 004 | 004-6.jpg, 004-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Modules tab, all four modules, 72% ringed; four steps to start, from the setup guide
+252 | 252-A.jpg, 252-B.jpg | 25/12/2026 17:10 | cover pair: two new covers for 252, no current cover in it
