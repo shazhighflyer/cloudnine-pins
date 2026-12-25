@@ -30,3 +30,4 @@ id | files | time
 011 | 011-set.jpg, 011-2.jpg, 011-3.jpg, 011-4.jpg | 25/12/2026 04:50 | all pictures remade with upright numbers and the card moved in 20 px; pictures 1 to 4 recropped with fewer columns, picture 4 rows have no 1 in the workbook's old-style font, smallest number 36.3 px
 110 | 110-A.jpg, 110-B.jpg | 25/12/2026 04:50 | cover test only, no set; the current cover is the corrected copy that says "for Goodnotes"
 110 | 110-A.jpg | 25/12/2026 05:06 | A redone after your note: page zoomed in, side tabs gone, every word at least 25 px inside the 4:5 tile; B unchanged
+251 | 251-set.jpg, 251-2.jpg, 251-3.jpg, 251-4.jpg, 251-A.jpg, 251-B.jpg | 25/12/2026 06:38 | new set and cover test
