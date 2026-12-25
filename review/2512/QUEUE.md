@@ -79,3 +79,5 @@ id | files | time
 212 | ../../social/2027-01/212-explainer-v2.mp4 | 25/12/2026 21:25 | new video, buyers' files only; sha256 21ae839d835bd3de45d76efa30aab2e5b32521d63baa477c0629de1f9cad8b5e; Etsy cut 212-etsy-14s-v2.mp4
 153 | ../../social/2027-01/153-explainer-v1.mp4 | 25/12/2026 21:26 | new video, buyers' files only; sha256 98b07ac034263ccfe54dfc3b754348b6bf418b6f3ee8426da6ecc719bc11f702; Etsy cut 153-etsy-14s-v1.mp4
 004 | ../../social/2027-01/004-explainer-v1.mp4 | 25/12/2026 21:37 | new video, buyers' files only; sha256 0c8f8430d13981dcd3be16e1cd3c1a25bfd9af1e0213997a070a362f0031602e; Etsy cut 004-etsy-14s-v1.mp4
+110 | 110-3-v2.jpg | 25/12/2026 22:04 | the line under the headline now says which juz are shown; nothing else changed
+253 | 253-4-v2.jpg | 25/12/2026 22:04 | new heading from Notion Build: See what's left each term, with the new crop
