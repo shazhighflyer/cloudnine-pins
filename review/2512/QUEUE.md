@@ -57,3 +57,6 @@ id | files | time
 072 | 072-6.jpg, 072-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Target Price tab, lowest price £5.10 ringed; four steps to start, from the setup guide
 004 | 004-6.jpg, 004-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Modules tab, all four modules, 72% ringed; four steps to start, from the setup guide
 252 | 252-A.jpg, 252-B.jpg | 25/12/2026 17:10 | cover pair: two new covers for 252, no current cover in it
+011 | 011-7b.jpg | 25/12/2026 17:22 | picture 7 redone: the four steps are now the four cards, "Google Sheets or desktop Excel" under the headline, no font line
+072 | 072-7b.jpg | 25/12/2026 17:22 | picture 7 redone: the four steps are now the four cards, "Google Sheets or desktop Excel" under the headline, no font line
+004 | 004-7b.jpg | 25/12/2026 17:22 | picture 7 redone: the four steps are now the four cards, "Google Sheets or desktop Excel" under the headline, no font line
