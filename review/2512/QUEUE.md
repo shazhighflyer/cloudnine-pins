@@ -53,3 +53,6 @@ id | files | time
 266 | 266-cover2-A.jpg, 266-cover2-B.jpg | 25/12/2026 15:11 | cover pair: two versions of the same cover, different line and card
 258 | 258-cover2-A.jpg, 258-cover2-B.jpg | 25/12/2026 15:11 | cover pair: two versions of the same cover, different title and line
 252 | 252-set.jpg, 252-2.jpg, 252-3.jpg, 252-4.jpg | 25/12/2026 17:02 | new set for 252 Sole Trader Money Hub (Notion), six pictures; a second cover comes later as a pair
+011 | 011-6.jpg, 011-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Transactions tab, five of eight payments, £72.50 ringed; four steps to start, from the setup guide
+072 | 072-6.jpg, 072-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Target Price tab, lowest price £5.10 ringed; four steps to start, from the setup guide
+004 | 004-6.jpg, 004-7.jpg | 25/12/2026 17:07 | new pictures 6 and 7: the Modules tab, all four modules, 72% ringed; four steps to start, from the setup guide
