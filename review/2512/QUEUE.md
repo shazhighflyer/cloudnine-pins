@@ -52,3 +52,4 @@ id | files | time
 258 | 258-6.jpg | 25/12/2026 15:11 | new picture: the workbook's own chart "Income and expenses by month", resized in a temporary copy, not redrawn; chart text 30 px
 266 | 266-cover2-A.jpg, 266-cover2-B.jpg | 25/12/2026 15:11 | cover pair: two versions of the same cover, different line and card
 258 | 258-cover2-A.jpg, 258-cover2-B.jpg | 25/12/2026 15:11 | cover pair: two versions of the same cover, different title and line
+252 | 252-set.jpg, 252-2.jpg, 252-3.jpg, 252-4.jpg | 25/12/2026 17:02 | new set for 252 Sole Trader Money Hub (Notion), six pictures; a second cover comes later as a pair
