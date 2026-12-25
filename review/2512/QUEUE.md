@@ -74,3 +74,4 @@ id | files | time
 110 | 110-3.jpg | 25/12/2026 21:15 | Ramadan planner, the Qur'an khatam tracker page; waits for Sheraz's yes
 110 | 110-4.jpg | 25/12/2026 21:15 | Ramadan planner, the Laylat al-Qadr page for the last ten nights; waits for Sheraz's yes
 110 | 110-5.jpg | 25/12/2026 21:15 | Ramadan planner, what you get; waits for Sheraz's yes
+011 | ../../social/2027-01/011-explainer-v2.mp4 | 25/12/2026 21:16 | new video, buyers' files only; sha256 f32d149a71459b56d1b7bad8a73acfc69b93698b93256bf5c6eeb32e5450bbdf; Etsy cut 011-etsy-14s-v2.mp4
