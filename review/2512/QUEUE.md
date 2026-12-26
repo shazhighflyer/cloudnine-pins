@@ -118,3 +118,8 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 110 | 110-desk-pin-2.jpg | 26/12/2026 15:12 | Ramadan iftar hosting page on the linen desk; goes out Wed 27/01 12:30
 110 | 110-desk-pin-3.jpg | 26/12/2026 15:12 | Ramadan Day 01 page (prayers, suhoor and iftar plans) on the linen desk; goes out Mon 01/02 12:30
 110 | 110-desk-pin-4.jpg | 26/12/2026 15:12 | Ramadan charity and sadaqah log page on the linen desk; goes out Fri 05/02 12:30
+084 | 084-1.jpg | 26/12/2026 15:22 | cover: Job Application Tracker UK on the Next Actions tab, one row due today
+084 | 084-2.jpg | 26/12/2026 15:22 | Applications: saved roles have no date applied, sent ones do
+084 | 084-3.jpg | 26/12/2026 15:22 | Events: one row for each interview, three for one employer
+084 | 084-4.jpg | 26/12/2026 15:22 | Review: your search at a glance, 12 applications sent
+084 | 084-5.jpg | 26/12/2026 15:22 | what you get, with the six real tab names
