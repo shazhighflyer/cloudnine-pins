@@ -164,3 +164,6 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 084 | ../../social/2027-01/084-explainer-v3.mp4 | 26/12/2026 23:07 | new video, buyers' files only; sha256 1fb58e72cb6839dd1a0462c76e709d90cbe2a28051f418ec832e0470dc6e1add; Etsy cut 084-etsy-14s-v2.mp4; same words as v2 with a sharp opening; use instead of v2
 084 | 084-etsy-14s-v2.mp4 | 26/12/2026 23:07 | the silent 14-second Etsy clip; use instead of 084-etsy-14s-v1; sha256 b7b228c8eddb741a741b6ad80f3a60d903abc97bbef4d4a2583b74ef95f1dce0
 245 | 245-etsy-14s-v2.mp4 | 26/12/2026 23:07 | the silent 14-second Etsy clip; shows a sale with a fee; packet slot 2; sha256 95a0c8e8bef2a4be1942b2ced4f089e0448cf5a6667b27c012965cb2795f7467
+234 | 234-desk-pin-4-v2.jpg | 26/12/2026 23:55 | same as 234-desk-pin-4 plus the line Records only, not tax advice under the subline; nothing else changed
+212 | 212-desk-pin-3.jpg | 26/12/2026 23:55 | Compare A6:D17 (rows 7-14 hidden): travel 1,104 and 1,800, hours 107.3 and 230.0, gross base less travel +304.00 (before tax); headline 1,000 more pay. Worth the longer commute?
+006 | 006-desk-pin-3.jpg | 26/12/2026 23:55 | Goodnotes PDF page 227 Cornell layouts (Classic, Diagram, Key terms), card 12 layouts in each module (Cornell 01 to 12)
