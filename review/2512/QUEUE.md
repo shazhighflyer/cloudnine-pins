@@ -114,3 +114,7 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 218 | ../../social/2027-01/218-explainer-v3.mp4 | 26/12/2026 15:21 | new video, buyers' files only; sha256 329e5d0d4df978b68e48164447f0329b59957422698c69c87ebe5cd5180305f0; Etsy cut none
 006 | ../../social/2027-01/006-explainer-v3.mp4 | 26/12/2026 15:21 | new video, buyers' files only; sha256 306d12e2d2ef53758ba0b893081de916541e78f5a0a2e5c262ca1b5ae4b91094; Etsy cut none
 217 | ../../social/2027-01/217-explainer-v3.mp4 | 26/12/2026 15:21 | new video, buyers' files only; sha256 beff80c908b186b8dc09fd398750e65c448bf2b3f6380f062abc668b044256fb; Etsy cut none
+110 | 110-desk-pin-1.jpg | 26/12/2026 15:12 | Ramadan khatam tracker page (30 juz) on the linen desk; goes out Thu 21/01 18:30
+110 | 110-desk-pin-2.jpg | 26/12/2026 15:12 | Ramadan iftar hosting page on the linen desk; goes out Wed 27/01 12:30
+110 | 110-desk-pin-3.jpg | 26/12/2026 15:12 | Ramadan Day 01 page (prayers, suhoor and iftar plans) on the linen desk; goes out Mon 01/02 12:30
+110 | 110-desk-pin-4.jpg | 26/12/2026 15:12 | Ramadan charity and sadaqah log page on the linen desk; goes out Fri 05/02 12:30
