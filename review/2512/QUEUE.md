@@ -106,3 +106,8 @@ id | files | time
 006 | ../../social/2027-01/006-explainer-v2.mp4 | 26/12/2026 14:56 | new video, buyers' files only; sha256 0b013bcfbbb51a30b7712bc16eb7d24f1e8cb7bb83ddc7c181d05d3ce11663bc; Etsy cut 006-etsy-14s-v2.mp4
 218 | ../../social/2027-01/218-explainer-v2.mp4 | 26/12/2026 14:56 | new video, buyers' files only; sha256 68c0e8b809b91cc81dc4fa931f53b1453ebd6689151c7abfb01423dd37bd18cb; Etsy cut 218-etsy-14s-v2.mp4
 done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays in use until Review and Sheraz say otherwise
+218 | 218-1-b2.jpg | 26/12/2026 15:09 | green cover with a figure card: 339 linked pages
+217 | 217-1-b2.jpg | 26/12/2026 15:09 | green cover with a figure card: 626 linked pages
+006 | 006-1-b2.jpg | 26/12/2026 15:09 | green cover with a figure card: 120 Cornell pages
+217 | 217-3-v2.jpg | 26/12/2026 15:09 | the card now says 42 for each month; nothing else changed
+006 | 006-4-v2.jpg | 26/12/2026 15:09 | the line under the headline now says Write in weights and marks; nothing else changed
