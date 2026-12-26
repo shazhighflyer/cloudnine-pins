@@ -101,3 +101,8 @@ id | files | time
 218 | 218-A.jpg, 218-B.jpg | 26/12/2026 14:15 | cover pair, letters mixed; for Review, not approved
 217 | 217-A.jpg, 217-B.jpg | 26/12/2026 14:15 | cover pair, letters mixed; for Review, not approved
 006 | 006-A.jpg, 006-B.jpg | 26/12/2026 14:15 | cover pair, letters mixed; for Review, not approved
+110 | ../../social/2027-01/110-explainer-v2.mp4 | 26/12/2026 14:56 | new video, buyers' files only; sha256 37d69bb80b8c78aa52b9cfe06af8dff6a3734ad2aa9fde2d9e154f0b8a0230a6; Etsy cut 110-etsy-14s-v2.mp4
+217 | ../../social/2027-01/217-explainer-v2.mp4 | 26/12/2026 14:56 | new video, buyers' files only; sha256 75f8759c796f2ce5992f10e3973509ad7ccbbc2270400556ad42c1b75038898e; Etsy cut 217-etsy-14s-v2.mp4
+006 | ../../social/2027-01/006-explainer-v2.mp4 | 26/12/2026 14:56 | new video, buyers' files only; sha256 0b013bcfbbb51a30b7712bc16eb7d24f1e8cb7bb83ddc7c181d05d3ce11663bc; Etsy cut 006-etsy-14s-v2.mp4
+218 | ../../social/2027-01/218-explainer-v2.mp4 | 26/12/2026 14:56 | new video, buyers' files only; sha256 68c0e8b809b91cc81dc4fa931f53b1453ebd6689151c7abfb01423dd37bd18cb; Etsy cut 218-etsy-14s-v2.mp4
+done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays in use until Review and Sheraz say otherwise
