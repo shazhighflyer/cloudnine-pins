@@ -125,3 +125,7 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 084 | 084-5.jpg | 26/12/2026 15:22 | what you get, with the six real tab names
 110 | ../../social/2027-01/110-explainer-v3.mp4 | 26/12/2026 15:25 | new video, buyers' files only; sha256 767c700c44da6ae71e303066e04900e8acf32684bed22398bed2579dfef73a06; Etsy cut none; listen to the word juz before posting
 084 | ../../social/2027-01/084-explainer-v1.mp4 | 26/12/2026 15:27 | new video, buyers' files only; sha256 c89af4bcab0a4afa09a533ef7dc462e72be48da74d70d44b68fe3155f533e7e2; Etsy cut 084-etsy-14s-v1.mp4
+110 | ../../social/2027-01/110-explainer-v4.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 772712f9dd281dbc799b90f35e37aa7b5c266bfe147c62602a88e4b1163f3cc0; Etsy cut none; use instead of v3
+217 | ../../social/2027-01/217-explainer-v4.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 571103cbb9a1c542044829ded47fa002ea525c0977b5b7b8c5561bd43a5fc127; Etsy cut none; use instead of v3
+084 | ../../social/2027-01/084-explainer-v2.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 372d4da1389df7879b4918a169be6984d71da63009039ae1de893631ac5bcccb; Etsy cut none; use instead of v1, whose 14-second Etsy cut still stands
+245 | ../../social/2027-01/245-explainer-v1.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 e8eac48b692edaf50a109b27963645498b6385fb76cf8170bab71f3e7a163dc7; Etsy cut 245-etsy-14s-v1.mp4; music only, the voice comes in a later version
