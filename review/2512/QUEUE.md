@@ -158,3 +158,5 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 072 | 072-desk-pin-3.jpg | 26/12/2026 18:12 | Target Price B16: contribution after Etsy fees 4.01 (new tab; replaces the repeated 072 picture in February)
 234 | 234-desk-pin-4.jpg | 26/12/2026 18:12 | Payments on account E6: still left to pay 50.00 (new tab)
 004 | 004-desk-pin-3.jpg | 26/12/2026 18:12 | Modules H10: current grade 72.0% (new tab)
+245 | 245-1-v2.jpg | 26/12/2026 18:19 | cover: the card says "Profit after fees and postage"; use instead of 245-1
+245 | 245-2-v2.jpg | 26/12/2026 18:19 | What did each sale make? Five sales that have a fee, "Fee used" shown, trainers ringed; use instead of 245-2
