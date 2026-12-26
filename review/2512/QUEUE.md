@@ -123,3 +123,4 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 084 | 084-3.jpg | 26/12/2026 15:22 | Events: one row for each interview, three for one employer
 084 | 084-4.jpg | 26/12/2026 15:22 | Review: your search at a glance, 12 applications sent
 084 | 084-5.jpg | 26/12/2026 15:22 | what you get, with the six real tab names
+110 | ../../social/2027-01/110-explainer-v3.mp4 | 26/12/2026 15:25 | new video, buyers' files only; sha256 767c700c44da6ae71e303066e04900e8acf32684bed22398bed2579dfef73a06; Etsy cut none; listen to the word juz before posting
