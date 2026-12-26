@@ -111,3 +111,7 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 006 | 006-1-b2.jpg | 26/12/2026 15:09 | green cover with a figure card: 120 Cornell pages
 217 | 217-3-v2.jpg | 26/12/2026 15:09 | the card now says 42 for each month; nothing else changed
 006 | 006-4-v2.jpg | 26/12/2026 15:09 | the line under the headline now says Write in weights and marks; nothing else changed
+110 | 110-desk-pin-1.jpg | 26/12/2026 15:12 | Ramadan khatam tracker page (30 juz) on the linen desk; goes out Thu 21/01 18:30
+110 | 110-desk-pin-2.jpg | 26/12/2026 15:12 | Ramadan iftar hosting page on the linen desk; goes out Wed 27/01 12:30
+110 | 110-desk-pin-3.jpg | 26/12/2026 15:12 | Ramadan Day 01 page (prayers, suhoor and iftar plans) on the linen desk; goes out Mon 01/02 12:30
+110 | 110-desk-pin-4.jpg | 26/12/2026 15:12 | Ramadan charity and sadaqah log page on the linen desk; goes out Fri 05/02 12:30
