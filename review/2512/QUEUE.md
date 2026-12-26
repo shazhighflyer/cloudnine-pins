@@ -111,3 +111,6 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 006 | 006-1-b2.jpg | 26/12/2026 15:09 | green cover with a figure card: 120 Cornell pages
 217 | 217-3-v2.jpg | 26/12/2026 15:09 | the card now says 42 for each month; nothing else changed
 006 | 006-4-v2.jpg | 26/12/2026 15:09 | the line under the headline now says Write in weights and marks; nothing else changed
+218 | ../../social/2027-01/218-explainer-v3.mp4 | 26/12/2026 15:21 | new video, buyers' files only; sha256 329e5d0d4df978b68e48164447f0329b59957422698c69c87ebe5cd5180305f0; Etsy cut none
+006 | ../../social/2027-01/006-explainer-v3.mp4 | 26/12/2026 15:21 | new video, buyers' files only; sha256 306d12e2d2ef53758ba0b893081de916541e78f5a0a2e5c262ca1b5ae4b91094; Etsy cut none
+217 | ../../social/2027-01/217-explainer-v3.mp4 | 26/12/2026 15:21 | new video, buyers' files only; sha256 beff80c908b186b8dc09fd398750e65c448bf2b3f6380f062abc668b044256fb; Etsy cut none
