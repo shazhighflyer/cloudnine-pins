@@ -160,3 +160,7 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 004 | 004-desk-pin-3.jpg | 26/12/2026 18:12 | Modules H10: current grade 72.0% (new tab)
 245 | 245-1-v2.jpg | 26/12/2026 18:19 | cover: the card says "Profit after fees and postage"; use instead of 245-1
 245 | 245-2-v2.jpg | 26/12/2026 18:19 | What did each sale make? Five sales that have a fee, "Fee used" shown, trainers ringed; use instead of 245-2
+245 | ../../social/2027-01/245-explainer-v2.mp4 | 26/12/2026 23:07 | new video, buyers' files only; sha256 12230b8b09986339887f0ebb4bf242e1ef80f7d9e558a2a3679070f7ed61b439; Etsy cut 245-etsy-14s-v2.mp4; shows a sale with a fee; use instead of v1; music only, the voice comes in a later version
+084 | ../../social/2027-01/084-explainer-v3.mp4 | 26/12/2026 23:07 | new video, buyers' files only; sha256 1fb58e72cb6839dd1a0462c76e709d90cbe2a28051f418ec832e0470dc6e1add; Etsy cut 084-etsy-14s-v2.mp4; same words as v2 with a sharp opening; use instead of v2
+084 | 084-etsy-14s-v2.mp4 | 26/12/2026 23:07 | the silent 14-second Etsy clip; use instead of 084-etsy-14s-v1; sha256 b7b228c8eddb741a741b6ad80f3a60d903abc97bbef4d4a2583b74ef95f1dce0
+245 | 245-etsy-14s-v2.mp4 | 26/12/2026 23:07 | the silent 14-second Etsy clip; shows a sale with a fee; packet slot 2; sha256 95a0c8e8bef2a4be1942b2ced4f089e0448cf5a6667b27c012965cb2795f7467
