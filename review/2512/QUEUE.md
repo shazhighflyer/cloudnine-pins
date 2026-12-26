@@ -86,3 +86,15 @@ id | files | time
 217 | ../../social/2027-01/217-explainer-v1.mp4 | 25/12/2026 23:02 | new video, buyers' files only; sha256 bc80d1b06bbd05093470a402ef4cd6e10d9103c63028c9be7d169a355d24e2bb; Etsy cut 217-etsy-14s-v1.mp4
 110 | ../../social/2027-01/110-explainer-v1.mp4 | 25/12/2026 23:02 | new video, buyers' files only; sha256 36d4530271d3ee88dd114915d3a48a8a96efafcfe0078331d44ba3aa0bccdc57; Etsy cut 110-etsy-14s-v1.mp4
 006 | ../../social/2027-01/006-explainer-v1.mp4 | 25/12/2026 23:02 | new video, buyers' files only; sha256 69c2b1d24093b222e7fe81a69f592c0a19d1914fb3fb805d9a21cf1888056c70; Etsy cut 006-etsy-14s-v1.mp4
+218 | 218-2.jpg | 26/12/2026 14:13 | planner picture 2: due dates: four assignments, labelled as a fictional example
+218 | 218-3.jpg | 26/12/2026 14:13 | planner picture 3: a module hub, one of 8
+218 | 218-4.jpg | 26/12/2026 14:13 | planner picture 4: the exam countdown page with four made-up topics
+218 | 218-5.jpg | 26/12/2026 14:13 | planner picture 5: what you get: 339 linked pages, 21 stickers
+217 | 217-2.jpg | 26/12/2026 14:13 | planner picture 2: a weekly page with five habits
+217 | 217-3.jpg | 26/12/2026 14:13 | planner picture 3: a daily page, one of 504
+217 | 217-4.jpg | 26/12/2026 14:13 | planner picture 4: the Weekly Reset page with one task carried forward
+217 | 217-5.jpg | 26/12/2026 14:13 | planner picture 5: what you get: 626 linked pages, 18 stickers
+006 | 006-2.jpg | 26/12/2026 14:13 | planner picture 2: a Cornell page shown in two parts
+006 | 006-3.jpg | 26/12/2026 14:13 | planner picture 3: a flashcard, question page and answer page
+006 | 006-4.jpg | 26/12/2026 14:13 | planner picture 4: a module hub with made-up marks
+006 | 006-5.jpg | 26/12/2026 14:13 | planner picture 5: what you get: 48 versions, 126 PNG stickers
