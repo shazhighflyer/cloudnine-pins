@@ -130,3 +130,8 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 084 | ../../social/2027-01/084-explainer-v2.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 372d4da1389df7879b4918a169be6984d71da63009039ae1de893631ac5bcccb; Etsy cut none; use instead of v1, whose 14-second Etsy cut still stands
 245 | ../../social/2027-01/245-explainer-v1.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 e8eac48b692edaf50a109b27963645498b6385fb76cf8170bab71f3e7a163dc7; Etsy cut 245-etsy-14s-v1.mp4; music only, the voice comes in a later version
 084 | 084-5-v2.jpg | 26/12/2026 17:03 | what you get: Google Sheets says "Any browser" instead of "Phone or computer"; use instead of 084-5. Pictures 1 to 4 were remade from the new file and came out the same
+245 | 245-1.jpg | 26/12/2026 17:13 | cover: UK Reseller Profit Tracker; new picture from the 26/12/2026 Example
+245 | 245-2.jpg | 26/12/2026 17:13 | What did each sale make?; new picture from the 26/12/2026 Example
+245 | 245-3.jpg | 26/12/2026 17:13 | What hasn’t sold yet?; new picture from the 26/12/2026 Example
+245 | 245-4.jpg | 26/12/2026 17:13 | Your sales against the £1,000 allowance; new picture from the 26/12/2026 Example
+245 | 245-5.jpg | 26/12/2026 17:13 | What you get; new picture from the 26/12/2026 Example
