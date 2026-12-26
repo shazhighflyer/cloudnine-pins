@@ -149,3 +149,4 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 245 | 245-3.jpg | 26/12/2026 17:13 | What hasn’t sold yet?; new picture from the 26/12/2026 Example
 245 | 245-4.jpg | 26/12/2026 17:13 | Your sales against the £1,000 allowance; new picture from the 26/12/2026 Example
 245 | 245-5.jpg | 26/12/2026 17:13 | What you get; new picture from the 26/12/2026 Example
+084 | 084-etsy-14s-v1.mp4 | 26/12/2026 18:04 | the silent 14-second Etsy clip, so Review can open it; sha256 426b43821f05cdcbb663a06997b66c7b4d67415a4acce3539fd05f1701ec7798; packet slot 2
