@@ -150,3 +150,11 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 245 | 245-4.jpg | 26/12/2026 17:13 | Your sales against the £1,000 allowance; new picture from the 26/12/2026 Example
 245 | 245-5.jpg | 26/12/2026 17:13 | What you get; new picture from the 26/12/2026 Example
 084 | 084-etsy-14s-v1.mp4 | 26/12/2026 18:04 | the silent 14-second Etsy clip, so Review can open it; sha256 426b43821f05cdcbb663a06997b66c7b4d67415a4acce3539fd05f1701ec7798; packet slot 2
+262 | 262-desk-pin-2-v2.jpg | 26/12/2026 18:08 | headline now says SQE1 Mock Scores Tracker UK (262 covers SQE1 only); nothing else changed from 262-desk-pin-2.jpg
+084 | 084-desk-pin-1.jpg | 26/12/2026 18:12 | Next Actions C10: due soon in 1 day (Overdue, Today, Due soon flags)
+084 | 084-desk-pin-2.jpg | 26/12/2026 18:12 | Review B18: 12 applications sent
+245 | 245-desk-pin-1.jpg | 26/12/2026 18:12 | Dashboard B9: profit after fees and postage 143.05
+245 | 245-desk-pin-2.jpg | 26/12/2026 18:12 | Items N15: Mesh platform trainers, profit 22.71 (no platform or Fees tab shown)
+072 | 072-desk-pin-3.jpg | 26/12/2026 18:12 | Target Price B16: contribution after Etsy fees 4.01 (new tab; replaces the repeated 072 picture in February)
+234 | 234-desk-pin-4.jpg | 26/12/2026 18:12 | Payments on account E6: still left to pay 50.00 (new tab)
+004 | 004-desk-pin-3.jpg | 26/12/2026 18:12 | Modules H10: current grade 72.0% (new tab)
