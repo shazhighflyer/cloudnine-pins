@@ -98,3 +98,6 @@ id | files | time
 006 | 006-3.jpg | 26/12/2026 14:13 | planner picture 3: a flashcard, question page and answer page
 006 | 006-4.jpg | 26/12/2026 14:13 | planner picture 4: a module hub with made-up marks
 006 | 006-5.jpg | 26/12/2026 14:13 | planner picture 5: what you get: 48 versions, 126 PNG stickers
+218 | 218-A.jpg, 218-B.jpg | 26/12/2026 14:15 | cover pair, letters mixed; for Review, not approved
+217 | 217-A.jpg, 217-B.jpg | 26/12/2026 14:15 | cover pair, letters mixed; for Review, not approved
+006 | 006-A.jpg, 006-B.jpg | 26/12/2026 14:15 | cover pair, letters mixed; for Review, not approved
