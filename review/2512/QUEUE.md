@@ -130,6 +130,20 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 084 | ../../social/2027-01/084-explainer-v2.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 372d4da1389df7879b4918a169be6984d71da63009039ae1de893631ac5bcccb; Etsy cut none; use instead of v1, whose 14-second Etsy cut still stands
 245 | ../../social/2027-01/245-explainer-v1.mp4 | 26/12/2026 17:00 | new video, buyers' files only; sha256 e8eac48b692edaf50a109b27963645498b6385fb76cf8170bab71f3e7a163dc7; Etsy cut 245-etsy-14s-v1.mp4; music only, the voice comes in a later version
 084 | 084-5-v2.jpg | 26/12/2026 17:03 | what you get: Google Sheets says "Any browser" instead of "Phone or computer"; use instead of 084-5. Pictures 1 to 4 were remade from the new file and came out the same
+262 | 262-desk-pin-2.jpg | 26/12/2026 17:12 | SQE mock scores page (Mock scores tab, best score 66.0) on the laptop desk; second pin for 262, for the February draft
+282 | 282-desk-pin-2.jpg | 26/12/2026 17:12 | Notion mock entry view (Mock score % 72, from the existing live capture) on the laptop desk; second pin for 282
+261 | 261-desk-pin-2.jpg | 26/12/2026 17:12 | OSCE Weakest 3 tab (weakest station average 1.83) on the laptop desk; second pin for 261
+267 | 267-desk-pin-2.jpg | 26/12/2026 17:12 | UKMLA question bank log page (page 6, latest set 74%) on the tablet; second pin for 267
+280 | 280-desk-pin-2.jpg | 26/12/2026 17:12 | Notion Today view (50 min session, from the existing live capture) on the laptop desk; second pin for 280
+253 | 253-desk-pin-2.jpg | 26/12/2026 17:12 | Notion module marks card (Cities and Society, current mark 70%, from the existing live capture) on the laptop desk; second pin for 253
+263 | 263-desk-pin-2.jpg | 26/12/2026 17:12 | CPD Summary tab (hours remaining 7) on the laptop desk; second pin for 263
+264 | 264-desk-pin-2.jpg | 26/12/2026 17:12 | Monthly summary tab (year-end profit) on the laptop desk; second pin for 264
+250 | 250-desk-pin-2.jpg | 26/12/2026 17:12 | Mileage Log tab, one journey claim (17.28) on the laptop desk; second pin for 250
+212 | 212-desk-pin-2.jpg | 26/12/2026 17:12 | Compare tab, annual travel cost and commute hours (extra travel 696) on the laptop desk; second pin for 212
+266 | 266-desk-pin-2.jpg | 26/12/2026 17:20 | Summary tab (hours left 138.5) on the laptop desk; second pin for 266
+011 | 011-desk-pin-2.jpg | 26/12/2026 17:20 | Categories tab (groceries left 777.50) on the laptop desk; second pin for 011
+258 | 258-desk-pin-2.jpg | 26/12/2026 17:20 | Year-end tab, income by line (cuts and styling) on the laptop desk; second pin for 258
+257 | 257-desk-pin-2.jpg | 26/12/2026 17:20 | Year-end tab, income by line (funded hours) on the laptop desk; second pin for 257
 245 | 245-1.jpg | 26/12/2026 17:13 | cover: UK Reseller Profit Tracker; new picture from the 26/12/2026 Example
 245 | 245-2.jpg | 26/12/2026 17:13 | What did each sale make?; new picture from the 26/12/2026 Example
 245 | 245-3.jpg | 26/12/2026 17:13 | What hasn’t sold yet?; new picture from the 26/12/2026 Example
