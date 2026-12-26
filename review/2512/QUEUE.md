@@ -140,3 +140,7 @@ done | 110, 217, 006 and 218 explainer-v2 are up | 26/12/2026 14:56 | v1 stays i
 264 | 264-desk-pin-2.jpg | 26/12/2026 17:12 | Monthly summary tab (year-end profit) on the laptop desk; second pin for 264
 250 | 250-desk-pin-2.jpg | 26/12/2026 17:12 | Mileage Log tab, one journey claim (17.28) on the laptop desk; second pin for 250
 212 | 212-desk-pin-2.jpg | 26/12/2026 17:12 | Compare tab, annual travel cost and commute hours (extra travel 696) on the laptop desk; second pin for 212
+266 | 266-desk-pin-2.jpg | 26/12/2026 17:20 | Summary tab (hours left 138.5) on the laptop desk; second pin for 266
+011 | 011-desk-pin-2.jpg | 26/12/2026 17:20 | Categories tab (groceries left 777.50) on the laptop desk; second pin for 011
+258 | 258-desk-pin-2.jpg | 26/12/2026 17:20 | Year-end tab, income by line (cuts and styling) on the laptop desk; second pin for 258
+257 | 257-desk-pin-2.jpg | 26/12/2026 17:20 | Year-end tab, income by line (funded hours) on the laptop desk; second pin for 257
